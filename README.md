@@ -4,6 +4,11 @@
 > Find friends, share ideas, and start discussions with pro bug bounty hunters and software developers/engineers. 
 > **[Join the bb-huge Discord Server](https://discord.gg/M4Wd5DAZMw)**
 
+> [!NOTE]
+> **Part of the BB-Huge Family — Looking for BB-Huge Pro?**  
+> This repository (`ShulkwiSEC/bb-huge`) is the public community edition.  
+> **[BB-Huge Pro](https://github.com/ShulkwiSEC/bb-huge-pro)** ([Docs](https://shulkwisec.github.io/bb-huge-pro/) · [Slides](https://shulkwisec.github.io/bb-huge-pro/slides/)) is the next-level Pro edition adding a **typed Knowledge Graph (v9)** with automatic cross-host exploit-chain inference, **3-layer FalkorDB GraphRAG**, a **multi-agent Referee Harness** (423 skills, 16+ vuln specialists), a **24-stage checkpointed recon engine**, **121 MCP tools**, dual-session **Identity Subsystem**, and a local **Practice Lab (`gym/`)**.
+
 > `/bb-huge` — one command. Multi-Domain Security Expert, loaded.
 Not a portal. A **Context Engineering Architecture** that converts your AI agent into a disciplined hunter across **Web, Mobile, Binary, and Source Code** with a single slash command. The web UI is the visible tip — the real power is the **350+ curated security skills** injected into the agent's brain.
 
