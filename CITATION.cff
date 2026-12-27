@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "bb-huge"
+message: "If you use bb-huge in security research or bug bounty workflows, please cite it as below."
+type: software
+authors:
+  - alias: "ShulkwiSEC"
+    website: "https://github.com/ShulkwiSEC"
+repository-code: "https://github.com/ShulkwiSEC/bb-huge"
+url: "https://shulkwisec.github.io/bb-huge-pro/"
+abstract: "Self-hosted AI bug bounty workbench, multi-domain context engineering architecture (350+ curated security skills across Web, Mobile, Binary, and Source Code), and MCP server for Claude Code, Codex, Gemini CLI, and OpenCode."
+keywords:
+  - bug-bounty
+  - ai-agents
+  - mcp
+  - model-context-protocol
+  - agent-skills
+  - cybersecurity
+  - offensive-security
+  - security-tools
+license: MIT
+version: "1.0.0"
+date-released: "2026-05-15"

@@ -1,13 +1,64 @@
-# bb-huge 🤗
+<div align="center">
+
+<h1>bb-huge 🤗</h1>
+
+<p><strong>One slash command (<code>/bb-huge</code>). Multi-Domain AI Bug Bounty Hub &amp; MCP Server across Web, Mobile, Binary, and Source Code.</strong></p>
+
+<p>
+  <a href="https://github.com/ShulkwiSEC/bb-huge/stargazers">
+    <img src="https://img.shields.io/github/stars/ShulkwiSEC/bb-huge?style=for-the-badge&logo=github&color=f59e0b&labelColor=161b22" alt="GitHub Stars" />
+  </a>
+  <a href="https://github.com/ShulkwiSEC/bb-huge/network/members">
+    <img src="https://img.shields.io/github/forks/ShulkwiSEC/bb-huge?style=for-the-badge&logo=git&color=3b82f6&labelColor=161b22" alt="GitHub Forks" />
+  </a>
+  <a href="https://github.com/ShulkwiSEC/bb-huge/releases/latest">
+    <img src="https://img.shields.io/github/v/release/ShulkwiSEC/bb-huge?style=for-the-badge&logo=githubactions&color=7c6aff&labelColor=161b22" alt="Latest Release" />
+  </a>
+  <a href="https://github.com/ShulkwiSEC/bb-huge">
+    <img src="https://hits.sh/github.com/ShulkwiSEC/bb-huge.svg?style=for-the-badge&label=Views&color=ec4899&labelColor=161b22" alt="Repository Views" />
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=161b22" alt="MIT License" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/ShulkwiSEC/bb-huge-pro">
+    <img src="https://img.shields.io/badge/Upgrade-BB--Huge_Pro-7c6aff?style=for-the-badge&logo=rocket&logoColor=white&labelColor=161b22" alt="BB-Huge Pro" />
+  </a>
+  <a href="skills/curated/MANIFEST.md">
+    <img src="https://img.shields.io/badge/Curated_Skills-350%2B-06d6a0?style=for-the-badge&logo=gnubash&logoColor=06d6a0&labelColor=161b22" alt="350+ Curated Skills" />
+  </a>
+  <a href="#the-architecture">
+    <img src="https://img.shields.io/badge/MCP_Tools-35%2B-3b82f6?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=161b22" alt="35+ MCP Tools" />
+  </a>
+  <a href="https://discord.gg/M4Wd5DAZMw">
+    <img src="https://img.shields.io/badge/Discord-Join_Hunters-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=161b22" alt="Join Discord" />
+  </a>
+  <a href="https://twitter.com/intent/tweet?text=Check%20out%20bb-huge%20%F0%9F%A4%97%20%E2%80%94%20self-hosted%20AI%20bug%20bounty%20hub%20%26%20MCP%20server%20with%20350%2B%20curated%20security%20skills%20for%20Claude%20Code%2C%20Codex%2C%20Gemini%20CLI%20%26%20OpenCode%20(MIT)%3A%20https%3A%2F%2Fgithub.com%2FShulkwiSEC%2Fbb-huge%20%23bugbounty%20%23AppSec%20%23MCP">
+    <img src="https://img.shields.io/badge/Share_on-X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=161b22" alt="Share on X" />
+  </a>
+</p>
+
+<p>
+  <a href="#the-architecture">Architecture</a> ·
+  <a href="#bb-huge-public-vs-bb-huge-pro">Public vs Pro</a> ·
+  <a href="#-curated-security-skills-350">350+ Skills</a> ·
+  <a href="#i-want-to">Quick Start</a> ·
+  <a href="#star-history--github-trends">Star History &amp; Trends</a> ·
+  <a href="https://shulkwisec.github.io/bb-huge-pro/">Pro Docs</a>
+</p>
+
+</div>
 
 > ### 🤗 Join the bb-huge Community!
-> Find friends, share ideas, and start discussions with pro bug bounty hunters and software developers/engineers. 
+> Find friends, share ideas, and start discussions with pro bug bounty hunters and software developers/engineers.
 > **[Join the bb-huge Discord Server](https://discord.gg/M4Wd5DAZMw)**
 
 > [!NOTE]
-> **Part of the BB-Huge Family — Looking for BB-Huge Pro?**  
-> This repository (`ShulkwiSEC/bb-huge`) is the public community edition.  
-> **[BB-Huge Pro](https://github.com/ShulkwiSEC/bb-huge-pro)** ([Docs](https://shulkwisec.github.io/bb-huge-pro/) · [Slides](https://shulkwisec.github.io/bb-huge-pro/slides/)) is the next-level Pro edition adding a **typed Knowledge Graph (v9)** with automatic cross-host exploit-chain inference, **3-layer FalkorDB GraphRAG**, a **multi-agent Referee Harness** (423 skills, 16+ vuln specialists), a **24-stage checkpointed recon engine**, **121 MCP tools**, dual-session **Identity Subsystem**, and a local **Practice Lab (`gym/`)**.
+> **Part of the BB-Huge Family — Looking for BB-Huge Pro?**
+> This repository (`ShulkwiSEC/bb-huge`) is the lightweight public community edition.
+> **[BB-Huge Pro](https://github.com/ShulkwiSEC/bb-huge-pro)** ([Docs](https://shulkwisec.github.io/bb-huge-pro/) · [Slides](https://shulkwisec.github.io/bb-huge-pro/slides/)) is the next-level Pro edition adding a **typed Knowledge Graph (v9)** with automatic cross-host exploit-chain inference, **3-layer FalkorDB GraphRAG**, a **multi-agent Referee Harness** (423 skills, 16+ vuln specialists), a **24-stage policy-gated checkpointed recon engine**, **121 MCP tools**, dual-session **Identity Subsystem**, and a local **Practice Lab (`gym/`)** — all MIT licensed and self-hosted.
 
 > `/bb-huge` — one command. Multi-Domain Security Expert, loaded.
 Not a portal. A **Context Engineering Architecture** that converts your AI agent into a disciplined hunter across **Web, Mobile, Binary, and Source Code** with a single slash command. The web UI is the visible tip — the real power is the **350+ curated security skills** injected into the agent's brain.
@@ -17,6 +68,21 @@ Not a portal. A **Context Engineering Architecture** that converts your AI agent
 |---|---|
 | [![Demo](assets/images/bb-huge-demo-thumbnail.webp)](https://github.com/user-attachments/assets/e8f98cdb-d679-4099-be2a-0a6dd4a6acf9) |<img width="auto" height="auto" alt="bb-huge-banner" src="https://github.com/user-attachments/assets/da28ed23-946d-4ef9-821b-f1eb8e2583c6" />
 |
+
+---
+
+## BB-Huge (Public) vs BB-Huge Pro
+
+| Feature | **BB-Huge (This Repo)** | [BB-Huge Pro](https://github.com/ShulkwiSEC/bb-huge-pro) |
+|---|---|---|
+| **License & Hosting** | MIT · 100% Local Self-Hosted | MIT · 100% Local Self-Hosted |
+| **MCP Tools** | 35+ MCP tools | **121 MCP tools** (AST-synced) |
+| **Security Skills** | 350+ curated multi-domain skills | **423 routed skills** + dynamic context assembly |
+| **Recon Engine** | Recon playbook & import scripts | **24-stage checkpointed engine** (policy-gated, crash-resumable, 0 LLM tokens) |
+| **Knowledge Graph** | Relational portal tracking | **Typed Hunt Graph v9** (52 predicates) + **3-layer FalkorDB GraphRAG** + chain inference |
+| **Agent Orchestration** | Single-agent `/bb-huge` SOPs | **Lead Referee + 16+ specialist hunters** + portal claims + dual-session verification |
+| **Practice Lab** | Theory Quiz | **Seeded Vulnerable Range (`gym/`)** + 70/30 scorecards |
+| **Best For** | Fast lightweight setup across Web/Mobile/Binary/Source | Serious solo hunters, teams & AI security engineers running 3+ programs |
 
 ---
 
@@ -631,7 +697,65 @@ bb-huge/
 
 ---
 
+## Star History & GitHub Trends
+
+Track live star velocity, ecosystem growth, and analytics for the entire **BB-Huge** family (`bb-huge` + `bb-huge-pro`):
+
+<div align="center">
+
+<a href="https://star-history.com/#ShulkwiSEC/bb-huge&ShulkwiSEC/bb-huge-pro&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ShulkwiSEC/bb-huge,ShulkwiSEC/bb-huge-pro&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ShulkwiSEC/bb-huge,ShulkwiSEC/bb-huge-pro&type=Date" />
+    <img alt="BB-Huge & BB-Huge Pro Star History Chart" src="https://api.star-history.com/svg?repos=ShulkwiSEC/bb-huge,ShulkwiSEC/bb-huge-pro&type=Date" width="820" />
+  </picture>
+</a>
+
+<br/><br/>
+
+<p>
+  <a href="https://ossinsight.io/analyze/ShulkwiSEC/bb-huge">
+    <img src="https://img.shields.io/badge/OSSInsight-Live_Analytics-7c6aff?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="OSSInsight Analytics" />
+  </a>
+  <a href="https://star-history.com/#ShulkwiSEC/bb-huge&ShulkwiSEC/bb-huge-pro&Date">
+    <img src="https://img.shields.io/badge/Star_History-Track_Growth-f59e0b?style=for-the-badge&logo=chartdotjs&logoColor=white&labelColor=161b22" alt="Star History" />
+  </a>
+  <a href="https://trendshift.io/">
+    <img src="https://img.shields.io/badge/Trendshift-GitHub_Momentum-06d6a0?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=161b22" alt="Trendshift" />
+  </a>
+  <a href="https://github.com/trending/python?since=daily">
+    <img src="https://img.shields.io/badge/GitHub_Trending-Python_Daily-3b82f6?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="GitHub Trending Python" />
+  </a>
+  <a href="https://github.com/ShulkwiSEC/bb-huge/pulse">
+    <img src="https://img.shields.io/badge/GitHub_Pulse-Repo_Activity-ec4899?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="GitHub Pulse" />
+  </a>
+</p>
+
+<br/>
+
+![Repobeats analytics](https://repobeats.axiom.co/api/embed/140af8987c6ab2e19efa5edf9fff602f8b2a1704.svg "Repobeats analytics image")
+
+</div>
+
+---
+
+## Community & Contributors
+
+If **bb-huge** helped you hunt faster or keep context across sessions:
+- **Star both repos** — [ShulkwiSEC/bb-huge](https://github.com/ShulkwiSEC/bb-huge) & [ShulkwiSEC/bb-huge-pro](https://github.com/ShulkwiSEC/bb-huge-pro)
+- **Join hunters on Discord** — [bb-huge Discord Server](https://discord.gg/M4Wd5DAZMw)
+- **Show the badge** in your profile, blog, or write-ups:
+  ```markdown
+  [![Hunted with bb-huge](https://img.shields.io/badge/hunted%20with-bb--huge-7c6aff)](https://github.com/ShulkwiSEC/bb-huge)
+  ```
+
+<div align="center">
+  <a href="https://github.com/ShulkwiSEC/bb-huge/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=ShulkwiSEC/bb-huge" alt="Contributors" />
+  </a>
+</div>
+
+---
+
 ## License
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
-
-![Alt](https://repobeats.axiom.co/api/embed/140af8987c6ab2e19efa5edf9fff602f8b2a1704.svg "Repobeats analytics image")
